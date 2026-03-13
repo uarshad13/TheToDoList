@@ -11,10 +11,6 @@ import java.awt.*;
 import java.awt.event.*;
 
 public class TheToDoList {
-
-	/**
-	 * @param args
-	 */
 	JFrame frame;
 	DefaultListModel<String> listModel;
 	JList<String> taskList;
@@ -52,8 +48,6 @@ public class TheToDoList {
 		deleteButton.addActionListener(e -> removeTask());
 		
 		frame.setVisible(true);
-		
-		
 	}
 	private void addTask() {
 		String task = taskInput.getText().trim();
@@ -70,46 +64,8 @@ public class TheToDoList {
 			JOptionPane.showMessageDialog(frame, "Please select a task to delete.");
 		}
 	}
-	
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		new TheToDoList();
-
 	}
-
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
